@@ -1,7 +1,7 @@
 ThisBuild / scalaVersion     := "2.13.18"
 ThisBuild / organization     := "uk.gov.nationalarchives"
 
-val awsVersion = "2.59.4"
+val awsVersion = "2.59.14"
 
 lazy val root = (project in file("."))
   .settings(
